@@ -1,0 +1,20 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-ES
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Ingresos"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Ingresos
+ref table DateTableTemplate_58fdad45-6b4d-407e-9387-af4118f69696
+ref table LocalDateTable_78104383-ea8a-4e85-a752-7cc6bc754b56
+
+ref cultureInfo es-ES
+

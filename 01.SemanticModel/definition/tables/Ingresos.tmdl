@@ -1,0 +1,87 @@
+table Ingresos
+	lineageTag: 36850b06-e231-4165-a1e0-dc57372498e3
+
+	column Año
+		dataType: string
+		lineageTag: 2f46c568-c67c-4c54-a22e-216d2bc1fe1f
+		summarizeBy: none
+		sourceColumn: Año
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: string
+		lineageTag: 78208d78-86a4-446b-99e2-c2b26aada688
+		summarizeBy: none
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ingresos
+		dataType: int64
+		formatString: 0
+		lineageTag: cfc85b5f-ce83-4f19-b7e2-f576e288ecb7
+		summarizeBy: sum
+		sourceColumn: Ingresos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gastos
+		dataType: int64
+		formatString: 0
+		lineageTag: f55eaa6e-a754-4092-be4f-1e62ca20dc1c
+		summarizeBy: sum
+		sourceColumn: Gastos
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Año - Mes '
+		dataType: string
+		lineageTag: 41a8150e-0988-4d3a-9371-44d5544b7ba7
+		summarizeBy: none
+		sourceColumn: "Año - Mes "
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0d5218cb-21fd-4d31-b22a-88f4a12e3800
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		variation Variación
+			isDefault
+			relationship: e2eb6c49-829c-4908-a07a-af0b0675a4e0
+			defaultHierarchy: LocalDateTable_78104383-ea8a-4e85-a752-7cc6bc754b56.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Ingresos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\User\Downloads\Ingresos.txt"),[Delimiter="	", Columns=2, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"Column1", type text}, {"Column2", type text}}),
+				    #"Columnas quitadas" = Table.RemoveColumns(#"Tipo cambiado",{"Column2"}),
+				    #"Filas superiores quitadas" = Table.Skip(#"Columnas quitadas",1),
+				    #"Dividir columna por delimitador" = Table.SplitColumn(#"Filas superiores quitadas", "Column1", Splitter.SplitTextByDelimiter(";", QuoteStyle.Csv), {"Column1.1", "Column1.2", "Column1.3", "Column1.4", "Column1.5"}),
+				    #"Tipo cambiado1" = Table.TransformColumnTypes(#"Dividir columna por delimitador",{{"Column1.1", type text}, {"Column1.2", type text}, {"Column1.3", type text}, {"Column1.4", type text}, {"Column1.5", type text}}),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(#"Tipo cambiado1", [PromoteAllScalars=true]),
+				    #"Tipo cambiado2" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"Año", Int64.Type}, {"Mes", type text}, {"Ingresos", Int64.Type}, {"Gastos", Int64.Type}, {"Descarga 10:00 am", type text}}),
+				    #"Columnas quitadas1" = Table.RemoveColumns(#"Tipo cambiado2",{"Descarga 10:00 am"}),
+				    #"Tipo cambiado3" = Table.TransformColumnTypes(#"Columnas quitadas1",{{"Año", type text}}),
+				    #"Personalizada agregada" = Table.AddColumn(#"Tipo cambiado3", "Año - Mes ", each [Año]&"-"&[Mes]),
+				    #"Tipo cambiado4" = Table.TransformColumnTypes(#"Personalizada agregada",{{"Año - Mes ", type text}}),
+				    #"Columna duplicada" = Table.DuplicateColumn(#"Tipo cambiado4", "Año - Mes ", "Año - Mes  - Copia"),
+				    #"Tipo cambiado5" = Table.TransformColumnTypes(#"Columna duplicada",{{"Año - Mes  - Copia", type date}}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Tipo cambiado5",{{"Año - Mes  - Copia", "Fecha"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

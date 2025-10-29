@@ -1,0 +1,5 @@
+relationship e2eb6c49-829c-4908-a07a-af0b0675a4e0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Ingresos.Fecha
+	toColumn: LocalDateTable_78104383-ea8a-4e85-a752-7cc6bc754b56.Date
+

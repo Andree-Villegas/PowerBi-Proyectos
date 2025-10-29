@@ -1,0 +1,962 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "ingreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingreso": {
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        },
+			        {
+			          "ingreso": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "año": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.ingreso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Ingresos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingreso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ingreso": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.gasto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Gastos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gasto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "gasto": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.año__me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Año - Mes "
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año - me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "año - me": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Año - Mes ": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "año me": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "año me": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "Año - Mes": {
+			            "State": "Generated",
+			            "Weight": 0.96029999999999993
+			          }
+			        },
+			        {
+			          "Año - Mes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.96029999999999993
+			          }
+			        },
+			        {
+			          "Año Mes": {
+			            "State": "Generated",
+			            "Weight": 0.96029999999999993
+			          }
+			        },
+			        {
+			          "Año Mes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.96029999999999993
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "ConceptualProperty": "Fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "date": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ingreso.fecha.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "jerarquía de fecha": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.fecha.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "año": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha año": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.fecha.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "trimestre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha trimestre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.fecha.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha me": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ingreso.fecha.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ingresos",
+			          "VariationSource": "Fecha",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "día": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha día": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "ingreso_fecha_me_has_ingreso_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.me": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.me"
+			          }
+			        },
+			        "ingreso.fecha.día": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.día"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "ingreso.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_trimestre_has_ingreso_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.trimestre"
+			          }
+			        },
+			        "ingreso.fecha.me": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "ingreso.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_año_has_ingreso_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.año": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.año"
+			          }
+			        },
+			        "ingreso.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.año"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "ingreso.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_jerarquía_de_fecha_has_ingreso_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "ingreso.fecha.día": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_jerarquía_de_fecha_has_ingreso_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "ingreso.fecha.me": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_jerarquía_de_fecha_has_ingreso_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "ingreso.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_jerarquía_de_fecha_has_ingreso_fecha_año": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "ingreso.fecha.año": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_años"
+			        }
+			      ]
+			    },
+			    "ingreso_fecha_has_jerarquía_de_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso.fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha"
+			          }
+			        },
+			        "ingreso.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha.jerarquía_de_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso.fecha"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha.jerarquía_de_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "ingreso_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.fecha": {
+			          "Target": {
+			            "Entity": "ingreso.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_fechas"
+			        }
+			      ]
+			    },
+			    "ingreso_has_año__me": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.año__me": {
+			          "Target": {
+			            "Entity": "ingreso.año__me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.año__me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_año__me"
+			        }
+			      ]
+			    },
+			    "ingreso_has_gasto": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.gasto": {
+			          "Target": {
+			            "Entity": "ingreso.gasto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.gasto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_gastos"
+			        }
+			      ]
+			    },
+			    "ingreso_has_ingreso": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.ingreso": {
+			          "Target": {
+			            "Entity": "ingreso.ingreso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.ingreso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_ingresos"
+			        }
+			      ]
+			    },
+			    "ingreso_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.me": {
+			          "Target": {
+			            "Entity": "ingreso.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_me"
+			        }
+			      ]
+			    },
+			    "ingreso_has_año": {
+			      "Binding": {
+			        "ConceptualEntity": "Ingresos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ingreso": {
+			          "Target": {
+			            "Entity": "ingreso"
+			          }
+			        },
+			        "ingreso.año": {
+			          "Target": {
+			            "Entity": "ingreso.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ingreso"
+			            },
+			            "Object": {
+			              "Role": "ingreso.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_have_años"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
